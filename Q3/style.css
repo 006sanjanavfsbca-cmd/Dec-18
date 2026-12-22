@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.intro, 
+.hint{
+    display: none;
+    padding: 10px;
+}
+
+.cards{
+    display: flex;
+    gap: 10px;
+
+}
+
+.card{
+    border: 1px solid black;
+    padding: 20px;
+}
+
+@media screen and (min-width: 601px) and (max-width: 900px){
+    .intro{
+        display: block;
+        background-color: aquamarine;
+    }
+}
+
+@media all and (max-width: 520px), all and (orientation: portrait){
+    .cards{
+        flex-direction: column;
+    }
+}
+
+@media not screen and (min-width: 768px){
+    .hint{
+        display: block;
+        background-color: rgb(255, 122, 122);
+    }
+}
